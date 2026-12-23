@@ -1,0 +1,15 @@
+print("Mrrp! Welcome to Meow")
+
+let x = 7
+if x > 5:
+  print("x is greater than five:", x)
+else:
+  print("small x")
+
+fn add(a, b):
+  return a + b
+
+print("2 + 3 =", add(2, 3))
+
+for i in range(5):
+  print("paw", i)

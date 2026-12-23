@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meow — Learn to code. Make things purr.</title>
+  <meta name="description" content="Learn the Meow programming language with 100 bite-sized lessons and a coding playground in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23ee86b5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38' fill='white' font-family='sans-serif'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="topbar">
+    <a class="brand" href="#" aria-label="Meow home"><span class="brand-mark">M</span> meow<span class="brand-period">.</span></a>
+    <div class="nav-links" aria-label="Main navigation">
+      <a href="#learn" data-page="learn">Learning</a>
+      <a href="#code" data-page="code">Coding</a>
+      <a href="https://github.com/Ezio-F4" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> A tiny language with big paws</div>
+        <h1>Learn a little.<br><em>Build a lot.</em></h1>
+        <p>Meet Meow: Python-inspired syntax, a native compiler, and a friendly place to learn by doing. Start with the basics, then make something of your own.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#learn">Explore 100 lessons <b>→</b></a>
+          <a class="button secondary" href="#code">Open the coding lab</a>
+        </div>
+        <div class="proof"><div><strong>100</strong><span>short lessons</span></div><div><strong>01</strong><span>in-browser lab</span></div><div><strong>∞</strong><span>things to make</span></div></div>
+      </div>
+      <div class="code-window" aria-label="Meow code example">
+        <div class="window-bar"><div class="dots"><i></i><i></i><i></i></div><span>hello.meow</span><b>● Ready</b></div>
+        <pre><code><span class="comment"># Your first Meow program</span>
+<span class="keyword">let</span> name = <span class="string">"friend"</span>
+
+<span class="keyword">fn</span> <span class="function">greet</span>(person):
+  <span class="keyword">print</span>(<span class="string">"Hello,"</span>, person)
+
+greet(name)</code></pre>
+        <div class="terminal"><span>›</span><div>Hello, friend</div></div>
+      </div>
+    </section>
+
+    <section class="workspace" id="learn">
+      <div class="workspace-heading">
+        <div><span class="kicker">LEARNING PATH</span><h2>One level at a time.</h2><p>100 bite-sized lessons take you from your first print to building complete programs.</p></div>
+        <div class="progress-card"><strong id="progress-count">0 / 100</strong><span>levels completed</span><div class="progress-track"><span id="progress-bar"></span></div></div>
+      </div>
+      <div class="learning-layout">
+        <aside class="level-sidebar">
+          <div class="sidebar-title">YOUR PATH <span>100 LEVELS</span></div>
+          <div id="chapter-list"></div>
+        </aside>
+        <article class="lesson-panel">
+          <div class="lesson-top"><span id="lesson-chapter">CHAPTER 01</span><span id="lesson-level">LEVEL 01 / 100</span></div>
+          <h3 id="lesson-title"></h3>
+          <p id="lesson-description"></p>
+          <div class="lesson-tip"><strong>Meow tip</strong><span id="lesson-tip"></span></div>
+          <div class="lesson-example">
+            <div class="example-heading"><span>TRY THIS CODE</span><button id="try-lesson">Open in coding lab →</button></div>
+            <pre id="lesson-code"></pre>
+          </div>
+          <div class="lesson-navigation"><button id="previous-level" class="button secondary">← Previous</button><button id="complete-level" class="button primary">Mark complete →</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="coding-section" id="code">
+      <div class="workspace-heading">
+        <div><span class="kicker">CODING LAB</span><h2>Write it. Run it. Meow.</h2><p>Try Meow right here in your browser—no installation needed.</p></div>
+        <button id="run-code" class="run-button"><span>▶</span> Run code <kbd>Ctrl ↵</kbd></button>
+      </div>
+      <div class="coding-toolbar">
+        <label for="example-picker">Start with an example</label>
+        <select id="example-picker">
+          <option value="starter">Meow starter</option><option value="variables">Variables</option><option value="decisions">Decisions</option><option value="loops">Loops</option><option value="functions">Functions</option>
+        </select>
+        <button id="reset-code" class="text-button">Reset example</button>
+      </div>
+      <div class="editor-grid">
+        <div class="editor">
+          <div class="editor-top"><span><i class="file-dot"></i> main.meow</span><span>MEOW</span></div>
+          <textarea id="code-editor" aria-label="Meow code editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        </div>
+        <div class="output">
+          <div class="editor-top"><span>Console</span><span id="run-status">READY</span></div>
+          <pre id="code-output" aria-live="polite">Your program output will show up here.</pre>
+        </div>
+      </div>
+      <p class="lab-note">The browser lab is a learning interpreter for the examples and core Meow syntax. Build native Meow programs with the command-line compiler.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">M</span> meow<span class="brand-period">.</span></a><span>Made for curious minds and fast little programs.</span><a href="#learn">Back to learning ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
